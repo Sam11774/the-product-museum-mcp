@@ -1,0 +1,11 @@
+{
+  "name": "the-product-museum",
+  "version": "2.0.0",
+  "description": "Discover weekly product launches, explore 32 walkable 3D museum rooms, and draft launches via OAuth 2.1 on The Product Museum.",
+  "contextFileName": "GEMINI.md",
+  "mcpServers": {
+    "the-product-museum": {
+      "httpUrl": "https://theproductmuseum.com/mcp"
+    }
+  }
+}
